@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+4937faa0002f9fc8b3653c1e57d5212a8025b901f2a839eb6736d92b64ca4d45  Theorems/Bocher/A.lean
+e2df67a8803c94b006ce9d7937a329c2e2949ee8d0963bb8ea6c44f70f50646e  Theorems/Bocher/B.lean
+b26941b71ad59981e3eae212ab137c1769c61af515bd4271127b1d1f5cc9565e  Theorems/Bocher/Equiv.lean
